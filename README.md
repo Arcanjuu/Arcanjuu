@@ -82,15 +82,6 @@ Formação técnica com foco em desenvolvimento de sistemas, programação, infr
 
 ---
 
-## `06` — GitHub Analytics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Arcanjuu&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arcanjuu&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## `07` — Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/arthur-arcanjo-maciel-198398261/)
