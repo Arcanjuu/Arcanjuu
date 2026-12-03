@@ -82,7 +82,7 @@ Formação técnica com foco em desenvolvimento de sistemas, programação, infr
 
 ---
 
-## `07` — Contato
+## `06` — Contato
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/arthur-arcanjo-maciel-198398261/)
 [![GitHub](https://img.shields.io/badge/GitHub-Arcanjuu-181717?style=for-the-badge&logo=github)](https://github.com/Arcanjuu)
